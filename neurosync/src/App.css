@@ -1,0 +1,358 @@
+/* 🌄 Background handled in App.js */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+/* 🧠 MAIN APP */
+.app {
+  min-height: 100vh;
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(135deg, #0f172a, #1e3a8a, #38bdf8);
+}
+.app::before,
+.app::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.35;
+}
+
+.app::before {
+  width: 350px;
+  height: 350px;
+  background: #6366f1;
+  top: 10%;
+  left: 15%;
+}
+
+.app::after {
+  width: 350px;
+  height: 350px;
+  background: #38bdf8;
+  bottom: 10%;
+  right: 15%;
+}
+/* 🔷 HEADER */
+.header {
+  width: 100%;
+  max-width: 1100px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 20px;
+  margin-bottom: 10px;
+
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(12px);
+
+  border-radius: 20px;
+}
+
+/* LEFT */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+/* RIGHT */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* LIVE STATUS */
+.live-status {
+  font-size: 12px;
+  text-align: center;
+  color: #334155;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #22c55e;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+/* ICONS */
+.icon-btn {
+  border: none;
+  background: rgba(255,255,255,0.6);
+  padding: 6px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* USER */
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  background: #6366f1;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+/* 🔔 Notification popup */
+.popup {
+  position: absolute;
+  top: 70px;
+  right: 120px;
+
+  background: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+   z-index: 9999;
+}
+
+/* ⚙️ Modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.4);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999; 
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  z-index: 10000;
+}
+
+/* 👤 Dropdown */
+.dropdown {
+  position: absolute;
+  top: 70px;
+  right: 20px;
+
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.dropdown p {
+  margin: 5px 0;
+  cursor: pointer;
+   z-index: 9999;
+}
+/* 🌞 LIGHT MODE (default) */
+.app.light {
+  color: #1e293b;
+}
+
+/* 🌙 DARK MODE */
+.app.dark {
+  color: #e2e8f0;
+}
+
+/* DARK cards */
+.app.dark .card {
+  background: rgba(15, 23, 42, 0.6);
+  color: #e2e8f0;
+}
+
+/* DARK textarea */
+.app.dark textarea {
+  background: rgba(15, 23, 42, 0.5);
+  color: white;
+}
+
+/* DARK buttons */
+.app.dark button {
+  background: #1e293b;
+  color: white;
+}
+
+/* 🧊 PREMIUM CARDS */
+.card {
+  width: 100%;
+  max-width: 900px;
+
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(14px);
+
+  border-radius: 20px;
+  padding: 25px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* ✨ TITLE */
+h1 {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+/* 📝 TEXT */
+h3 {
+  color: #334155;
+}
+
+p {
+  color: #475569;
+}
+
+/* ✍️ TEXTAREA */
+textarea {
+  width: 100%;
+  border-radius: 12px;
+  border: none;
+  padding: 12px;
+
+  background: rgba(255, 255, 255, 0.6);
+  outline: none;
+}
+
+/* 🔘 BUTTONS */
+button {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+
+  background: #e0e7ff;
+  color: #3730a3;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #c7d2fe;
+  transform: scale(1.05);
+}
+/* 🔥 PREMIUM FOOTER */
+.footer {
+  width: 100%;
+  margin-top: 40px;
+  padding: 30px 20px;
+
+  background: linear-gradient(135deg, #6fa9ed);
+  color: white;
+
+  text-align: center;
+  border-radius: 20px 20px 0 0;
+}
+
+/* SOCIAL ICONS */
+.footer .social {
+  margin-bottom: 15px;
+}
+
+.footer .social a {
+  display: inline-block;
+  margin: 0 10px;
+
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.192);
+
+  color: rgb(132, 136, 201);
+  font-size: 18px;
+
+  transition: 0.3s;
+}
+
+.footer .social a:hover {
+  background: #c7d2fe;
+  color: black;
+  transform: scale(1.1);
+}
+
+/* LINKS */
+.footer .list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer .list a {
+  color: #f1f5f9;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer .list a:hover {
+  color: #acddf6;
+}
+
+/* COPYRIGHT */
+.footer .copyright {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #e5e7eb;
+}
+
+/* 💬 CHAT COLORS */
+pre {
+  font-family: inherit;
+}
